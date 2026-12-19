@@ -1,3 +1,5 @@
+![Beninha de fone rosa](https://vds291052.github.io/vanessa-silva-site/assets/beninha-app-capa.png)
+
 # Beninha — Assistente de IA
 
 A Beninha é a assistente de inteligência artificial criada pela **Vanessa Silva**, unindo Análise e Desenvolvimento de Sistemas, IA e vendas.
